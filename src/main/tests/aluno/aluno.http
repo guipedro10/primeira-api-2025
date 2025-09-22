@@ -1,12 +1,11 @@
-@url = https://verbose-broccoli-gg67qrp7ggjhw66r-8080.app.github.dev/alunos
+@url = https://redesigned-space-giggle-wwqvrjqgjgrf995r-8080.app.github.dev/alunos
 
 POST {{url}}
 Content-Type: application/json
 
 {
-    "id": 2,
-    "nome": "Nome2",
-    "idade": 21
+    "nome": "Nome5",
+    "idade": 17
 }
 
 ###
@@ -19,14 +18,14 @@ GET {{url}}/1
 
 ###
 
-PUT {{url}}/1
+PUT {{url}}/5
 Content-Type: application/json
 
 {
-    "nome": "Nome1",
-    "idade": 19
+    "nome": "Nome5",
+    "idade": 24
 }
 
 ###
 
-DELETE {{url}}/2
+DELETE {{url}}/5
